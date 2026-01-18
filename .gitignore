@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Raw data (不要把EEG原始数据放进仓库)
+data/**
+*.edf
+*.gdf
+*.fif
+!data/README.md
+!data/.gitkeep
+
+# Large outputs / temp
+results/tmp/
